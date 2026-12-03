@@ -1,3 +1,22 @@
+# New direction (Matt, Nov 28 evening)
+
+Matt deleted the turkey carousel and the guess-the-bird reel. He wants beautiful photography or trends, not text graphics on Wikimedia Commons photos. The 5 old planned posts (finch, crow/raven, feeder, waxwing, quiz) are dropped. Their files stay in the repo unused.
+
+What's still up: the sunset seabird carousel (Nov 28, 6:18 PM Mountain). That's the model.
+
+Formats, all from Matt's own photos and clips:
+1. Photo carousel per outing: 4 to 8 of his best frames, no text on the photos, optional blurred Bird Assist end slide, short caption that asks a question. About weekly.
+2. "Lately on my SD card" reel (trending, Newengen Nov 27): 8 to 15 quick cuts of recent shots with one hook line. He adds trending sound in the Instagram app.
+3. Close-up-to-wide reveal reel (trending camera move): open tight on an eye or feather, pull back to the whole bird. Needs full-resolution originals.
+4. Result-first demo reel: his photo first, then a screen recording of Bird Assist naming it. The one format that shows the app. He records the screen.
+5. A named series, like "Bird of the day", built from his archive.
+
+Limits: no audio can be added through the posting connector, so trending sound is added by Matt in the app. Business accounts only get licensed audio (Newengen).
+
+Needs from Matt: 10+ photos as original files (not screenshots or compressed), any short clips, and one screen recording of the app identifying a bird.
+
+---
+
 # Bird Assist Instagram: week of Nov 26 to Dec 2
 
 Account: @birdassist.app only. Nothing here has been posted. Every post waits for Matt's yes.
@@ -116,3 +135,26 @@ Caption:
 Golden hour, three species, one rock 🌅 Could you name them all? Bird Assist can, from a single photo. Free on the App Store, link in bio.
 
 #seabirds #birdphotography #goldenhour #birding #birdsofinstagram
+
+## Next photo-then-app reel idea (Dec 1, tightened Dec 2): the cormorant
+
+The trip-scan reel stalled at 95 accounts. 86% of viewers swiped away in the first 3 seconds and the average watch was 3.6 seconds (Instagram stats, Dec 2). So the hook has to land in the first second and the whole reel stays about 7 seconds.
+
+- 0s: his cormorants-drying-wings photo fills the screen with "Why is this bird doing this? 🤔" already on it in the first frame. No intro, logo or fade-in.
+- 1.5-4s: the app clip, cut straight to the result naming it a Double-crested Cormorant. Skip the tapping and loading, 2.5 seconds at most.
+- 4-7s: back to the photo with "Its feathers soak up water so it can dive. Then it has to air-dry 😂". Ending on the same photo lets it loop.
+- Cover: the first frame, with the question.
+- Matt records the app part on his phone and adds a trending sound in the Instagram app.
+
+Caption: Spotted this on the cliffs and had no idea what it was doing. Bird Assist named it in a second. Free on the App Store, link in bio.
+#birding #birdwatching #birdphotography #birdsofinstagram #birdapp
+
+## Post 9: desert birds carousel (Matt's 6 photos, Dec 3)
+
+Files: 09-desert-raptors-carousel/photo-1..7.jpg. Slides 1-6 are his photos in the order he sent them, cropped to 3:2 so no bird gets cut. Slide 7 is the Bird Assist end slide on photo 1 blurred, same look as post 8's.
+Birds (my read): hummingbird in flight (looks like Anna's), Hooded Oriole, Great Horned Owl, Crested Caracara, Harris's Hawk, two Harris's Hawks.
+
+Caption:
+Six photos, five species 🦉 Which one's your favorite? Can't name them all? Bird Assist can, from a single photo. Free on the App Store, link in bio.
+
+#birdphotography #birdsofprey #hummingbird #birding #birdsofinstagram
